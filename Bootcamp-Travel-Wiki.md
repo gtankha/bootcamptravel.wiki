@@ -10,6 +10,12 @@
 
 
 
+
+
+
+
+
+
 ### Project Status
 The app is about 90% complete (as of Wednesday September 9th, 2020) and satisfies all the requirements (listed above) as follows:
 1. It uses 3 server-side API's, 2 of which return data in JSON format:
