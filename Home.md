@@ -1,4 +1,4 @@
-###Welcome to the bootcamptravel wiki!
+### Welcome to the bootcamptravel wiki!
 
 [Project Status](#project-status)
 
