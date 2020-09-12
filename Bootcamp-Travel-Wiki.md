@@ -1,10 +1,10 @@
 [Project Status](###Project-Status)
 
-###Challenges & Limitations
-###Successes
-###GitHub Pages Deployment URL
-###How to Use the App
-###Screenshots
+[Challenges & Limitations](###Challenges-&-Limitations)
+Successes
+GitHub Pages Deployment URL
+How to Use the App
+Screenshots
 
 
 
@@ -40,7 +40,7 @@ The app is about 90% complete (as of Wednesday September 9th, 2020) and satisfie
         3. User can save a search item as a favorite. (It is stored in localStorage)
         4. Favorites are stored in localStorage and loaded at revisit & refresh.
 
-## Challenges & Limitations
+###Challenges & Limitations
 1. RapidAPI limits the fetch requests to 5/second and 500/month (for tha basic free account), which is not enough for testing purposes.
 2. Amadeus API is a testing API, and it requires an access token that expires every 30 minutes. So we have to renew it every 30 minutes when testing fetch requests.
 3. Airhex API put a watermark on the airline logos unless the request is paid. We contacted them and they only offer commercial licenses.
