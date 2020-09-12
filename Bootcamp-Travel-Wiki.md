@@ -8,7 +8,7 @@ Screenshots
 
 
 
-###Project Status
+### Project Status
 The app is about 90% complete (as of Wednesday September 9th, 2020) and satisfies all the requirements (listed above) as follows:
 1. It uses 3 server-side API's, 2 of which return data in JSON format:
     1. Rapid API for hotels (JSON) - 2 different fetch requests are sent to access hotel information: https://hotels4.p.rapidapi.com/locations/search
