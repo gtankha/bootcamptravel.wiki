@@ -2,10 +2,9 @@
 
 [Project Status](wiki/project-status)
 
-[Challenges & Limitations](#challenges--limitations)
+[Challenges & Limitations](wiki/challenges-&-limitations)
 
-[Successes](#successes)
+[Successes](wiki/successes)
 
-[How to Use the App](#how-to-use-the-app)
+[How to Use the App](wiki/how-to-use-the-app)
 
-[Screenshots](#screenshots)
