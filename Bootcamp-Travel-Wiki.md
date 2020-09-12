@@ -1,5 +1,3 @@
-### Bootcamp Travel Wiki
-
 [Project Status](#Project Status)
 
 Challenges & Limitations
