@@ -1,6 +1,6 @@
 [Project Status](#project-status)
 
-[Challenges & Limitations](#challenges-&-limitations)
+[Challenges & Limitations](#challenges--limitations)
 Successes
 GitHub Pages Deployment URL
 How to Use the App
