@@ -1,6 +1,6 @@
 ### Welcome to the bootcamptravel wiki!
 
-[Project Status](#project-status)
+[Project Status](wiki/project-status)
 
 [Challenges & Limitations](#challenges--limitations)
 
