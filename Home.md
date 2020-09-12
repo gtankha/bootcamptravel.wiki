@@ -13,6 +13,8 @@
     - and access my favorites list in the future[Project Status](wiki/project-status)
 ```
 
+[Project Status](wiki/project-status)
+
 [Challenges & Limitations](wiki/challenges-&-limitations)
 
 [Successes](wiki/successes)
