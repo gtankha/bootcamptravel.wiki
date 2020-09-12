@@ -19,13 +19,3 @@
 | Gautam Tankha | https://github.com/gtankha | Project Manager & Hotel search | `hotel.js` |
 | Marco Evangelista | https://github.com/marcobjj | User Interface (Structure & Styling) | `index.html`, `style.css`, & `script.js` |
 | Ahmad El Gamal | https://github.com/ahmadelgamal | Flights search | `flights.js` |
-
-
-[Project Status](wiki/project-status)
-
-[Challenges & Limitations](wiki/challenges-&-limitations)
-
-[Successes](wiki/successes)
-
-[How to Use the App](wiki/how-to-use-the-app)
-
