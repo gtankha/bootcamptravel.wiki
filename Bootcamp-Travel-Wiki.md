@@ -1,10 +1,9 @@
 [Project Status](#project-status)
 
 [Challenges & Limitations](#challenges--limitations)
-Successes
-GitHub Pages Deployment URL
-How to Use the App
-Screenshots
+[Successes](#successes)
+[How to Use the App](#how-to-use-the-app)
+[Screenshots](#screenshots)
 
 
 
@@ -50,12 +49,6 @@ The app is about 90% complete (as of Wednesday September 9th, 2020) and satisfie
 1. Collaboration and teamwork! The group was active on Slack, Zoom and GitHub.
 1. Marco gave us a jumpstart by developing the structure (HTML) and styling (CSS) very early on in the project timeline, which made the rest of the work easier to implement.
 1. This project was an excellent opportunity to learn how to collaborate on GitHub.
-
-## GitHub Pages Deployment URL
-The app is deployed at the following GitHub Pages URL: https://gtankha.github.io/bootcamptravel/
-
-## GitHub Repo URL
-https://github.com/gtankha/bootcamptravel/
 
 ## How to Use the App
 This app is very simple to use. Just follow these steps:
