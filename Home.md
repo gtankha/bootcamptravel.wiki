@@ -1,4 +1,4 @@
-## Welcome to the bootcamptravel wiki!
+## Welcome to the Bootcamp Travel Wiki!
 
 **Bootcamp Travel** is group 7's project 1 at the University of California, Berkeley, extension, blended-online full-stack web-development part-time bootcamp.
 
