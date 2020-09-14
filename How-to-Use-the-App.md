@@ -6,5 +6,5 @@ This app is very simple to use. Just follow these steps:
     - For flights: by price, departure time, or arrival time
 - Scroll through the list of search results
 - Pick your favorite hotel or flight
-- Click on the favorite icon to save it to memory (you may choose up to 5 flights and/or 5 hotels)
+- Click on the favorite icon to save it to memory
 - Revisit the website at any time to see your favorite items, or make new searches!
