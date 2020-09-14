@@ -2,7 +2,7 @@ The app is 100% complete (as of Sunday September 13th, 2020) and satisfies all t
 1. It uses 3 server-side API's, 2 of which return data in JSON format:
     1. Rapid API for hotels (JSON) - 2 different fetch requests are sent to access hotel information: https://hotels4.p.rapidapi.com/locations/search
     2. Amadeus API for flights search (JSON): https://test.api.amadeus.com/v2/shopping/flight-offers
-    3. Airhex API for airline carrier logos: https://content.airhex.com/content/logos/airlines
+    3. Daisycon API for airline carrier logos: https://daisycon.io/images/airline/?
 2. It uses UI Kit framework for styling (CSS).
 3. It uses localStorage to store the user's favorite search items.
 4. It is responsive, designed mobile-first using UI Kit.
